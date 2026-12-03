@@ -3,6 +3,12 @@
 Cool stuff built around [Redis](https://redis.io): tools, demos, experiments
 and anything else that makes Redis more fun to use.
 
+## Start here
+
+New to Redis? [**get-redis**](https://github.com/redisusers/get-redis) shows
+how to try a free hosted Redis in minutes, then run your own with Docker
+Compose, Coolify or Kubernetes.
+
 ## What you'll find here
 
 - **Tools** that make working with Redis easier.
