@@ -9,6 +9,12 @@ New to Redis? [**get-redis**](https://github.com/redisusers/get-redis) shows
 how to try a free hosted Redis in minutes, then run your own with Docker
 Compose, Coolify or Kubernetes.
 
+## Projects
+
+- [**bookmark-sync**](https://github.com/redisusers/bookmark-sync): a Chrome
+  and Firefox extension that syncs your bookmarks to your own Redis, on
+  Upstash or self-hosted.
+
 ## What you'll find here
 
 - **Tools** that make working with Redis easier.
